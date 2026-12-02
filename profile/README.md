@@ -9,21 +9,10 @@ Korean is a first-class locale in everything here, not a translation layer bolte
 
 | Repository | What it does |
 |---|---|
-| [redrob-os](https://github.com/redrob-labs/redrob-os) | Agentic operating system for Raspberry Pi 5 that runs a resident agent in a sandbox |
 | [redrob-code](https://github.com/redrob-labs/redrob-code) | AI coding agent for your terminal, with Korean as a first-class locale |
-| [redrob-browser](https://github.com/redrob-labs/redrob-browser) | Web browser with the agent built in, so it can read, act on and automate the web for you |
 | [redrob-canvas](https://github.com/redrob-labs/redrob-canvas) | Agentic graphics editor built with Rust and Qt Quick |
 | [redrob-film](https://github.com/redrob-labs/redrob-film) | Agentic video editor: describe the cut and let the agent make it |
-| [redrob-shape](https://github.com/redrob-labs/redrob-shape) | Agentic 3D suite that shapes and shades models by prompt and opens existing `.blend` files |
 | [redrob-cad](https://github.com/redrob-labs/redrob-cad) | Parametric 3D modeller where an agent helps you design, constrain and iterate on parts |
-| [redrob-board](https://github.com/redrob-labs/redrob-board) | PCB design studio that takes a spoken spec to a factory-ready board |
-
-### Research and evaluation
-
-| Repository | What it does |
-|---|---|
-| [redrob-eval](https://github.com/redrob-labs/redrob-eval) | Open LLM evaluation workbench: verifiable prompts, blind preference, self-hosted on your GPU |
-| [redrob-image](https://github.com/redrob-labs/redrob-image) | Open-weight text-to-image model, free to use and free for commercial use |
 
 ### Design system
 

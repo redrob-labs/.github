@@ -10,14 +10,11 @@ merge.
 | Repository | Upstream |
 |---|---|
 | `redrob-code` | opencode |
-| `redrob-browser` | Obscura |
+| `redrob-browser` (archived) | Obscura |
 | `redrob-cad` | CADCraft |
 | `redrob-canvas` | PhotoCraft, VectorCraft, DesignCraft, craft-libs |
 | `redrob-film` | FilmCraft |
-| `redrob-os` | ZeroClaw (`agent/`), Fedora Atomic base image |
-
-`redrob-board` and `redrob-shape` are not forks: they are
-written from scratch and only read other projects for methods.
+| `redrob-os` (archived) | ZeroClaw (`agent/`), Fedora Atomic base image |
 
 Each repository records its own upstream and the exact point it sits on, in `UPSTREAM.md`,
 `NOTICE`, `NOTICE.md` or `SOURCE_ORIGINS.md`, with the pin in `upstream-base.json` where there
