@@ -9,14 +9,11 @@ English: [FORKS.md](./FORKS.md)
 | 저장소 | 상류 |
 |---|---|
 | `redrob-code` | opencode |
-| `redrob-browser` | Obscura |
+| `redrob-browser` (보관됨) | Obscura |
 | `redrob-cad` | CADCraft |
 | `redrob-canvas` | PhotoCraft, VectorCraft, DesignCraft, craft-libs |
 | `redrob-film` | FilmCraft |
-| `redrob-os` | ZeroClaw (`agent/`), Fedora Atomic 기본 이미지 |
-
-`redrob-board`, `redrob-shape` 은 포크가 아닙니다. 처음부터 직접
-작성했고, 다른 프로젝트는 방법을 참고하려고 읽기만 합니다.
+| `redrob-os` (보관됨) | ZeroClaw (`agent/`), Fedora Atomic 기본 이미지 |
 
 각 저장소는 자기 상류와 자기가 올라앉은 정확한 지점을 `UPSTREAM.md`, `NOTICE`, `NOTICE.md`,
 `SOURCE_ORIGINS.md` 중 하나에 기록하고, 핀이 있으면 `upstream-base.json` 에 있습니다.
