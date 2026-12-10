@@ -1,7 +1,7 @@
 ## Redrob Labs
 
-Applied AI research at Redrob. Open weights, open evals, Apache-2.0. Inference under hardware
-constraints, evaluation for high-fertility languages.
+Open source apps and the design system from [Redrob](https://redrob.ai/): an AI agent built
+into the tools you already work in. Apache-2.0 or MIT, per repository.
 
 Korean is a first-class locale in everything here, not a translation layer bolted on afterwards.
 
