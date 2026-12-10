@@ -12,7 +12,6 @@ Korean is a first-class locale in everything here, not a translation layer bolte
 | [redrob-code](https://github.com/redrob-labs/redrob-code) | AI coding agent for your terminal, with Korean as a first-class locale |
 | [redrob-canvas](https://github.com/redrob-labs/redrob-canvas) | Agentic graphics editor built with Rust and Qt Quick |
 | [redrob-film](https://github.com/redrob-labs/redrob-film) | Agentic video editor: describe the cut and let the agent make it |
-| [redrob-cad](https://github.com/redrob-labs/redrob-cad) | Parametric 3D modeller where an agent helps you design, constrain and iterate on parts |
 
 ### Design system
 

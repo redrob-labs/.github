@@ -10,7 +10,6 @@ English: [FORKS.md](./FORKS.md)
 |---|---|
 | `redrob-code` | opencode |
 | `redrob-browser` (보관됨) | Obscura |
-| `redrob-cad` | CADCraft |
 | `redrob-canvas` | PhotoCraft, VectorCraft, DesignCraft, craft-libs |
 | `redrob-film` | FilmCraft |
 | `redrob-os` (보관됨) | ZeroClaw (`agent/`), Fedora Atomic 기본 이미지 |

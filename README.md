@@ -42,8 +42,8 @@ is per organization; the standards are not.
 Recorded because an unrecorded gap reads as the standard being wrong.
 
 [GITFLOW.md](https://github.com/mckinley-and-rice/.github/blob/main/docs/GITFLOW.md) makes
-`develop` the default branch. All five active repositories here (`redrob-code`, `redrob-canvas`,
-`redrob-film`, `redrob-cad`, `redrob-ui`) are on `develop`. Only the archived `redrob-image`,
+`develop` the default branch. All four active repositories here (`redrob-code`, `redrob-canvas`,
+`redrob-film`, `redrob-ui`) are on `develop`. Only the archived `redrob-image`,
 `redrob-studio` and `redrob-verify` are still on `main`, and an archived repository takes no
 changes, so they stay as they are. The `redrob-labs` website repository lives in the other
 organization and follows its rules there.
