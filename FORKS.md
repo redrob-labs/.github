@@ -11,7 +11,6 @@ merge.
 |---|---|
 | `redrob-code` | opencode |
 | `redrob-browser` (archived) | Obscura |
-| `redrob-cad` | CADCraft |
 | `redrob-canvas` | PhotoCraft, VectorCraft, DesignCraft, craft-libs |
 | `redrob-film` | FilmCraft |
 | `redrob-os` (archived) | ZeroClaw (`agent/`), Fedora Atomic base image |

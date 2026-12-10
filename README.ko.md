@@ -41,8 +41,8 @@ English: [README.md](./README.md)
 기록되지 않은 격차는 표준이 틀린 것으로 읽히므로 적어 둡니다.
 
 [GITFLOW.ko.md](https://github.com/mckinley-and-rice/.github/blob/main/docs/GITFLOW.ko.md) 는
-`develop` 을 기본 브랜치로 삼습니다. 여기서 쓰는 저장소 다섯 개(`redrob-code`, `redrob-canvas`,
-`redrob-film`, `redrob-cad`, `redrob-ui`)는 모두 `develop` 입니다. 보관된 `redrob-image`,
+`develop` 을 기본 브랜치로 삼습니다. 여기서 쓰는 저장소 네 개(`redrob-code`, `redrob-canvas`,
+`redrob-film`, `redrob-ui`)는 모두 `develop` 입니다. 보관된 `redrob-image`,
 `redrob-studio`, `redrob-verify` 만 아직 `main` 이고, 보관된 저장소는 변경을 받지 않으므로 그대로
 둡니다. `redrob-labs` 웹사이트 저장소는 다른 조직에 있고 그곳 규칙을 따릅니다.
 
