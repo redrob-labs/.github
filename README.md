@@ -42,11 +42,11 @@ is per organization; the standards are not.
 Recorded because an unrecorded gap reads as the standard being wrong.
 
 [GITFLOW.md](https://github.com/mckinley-and-rice/.github/blob/main/docs/GITFLOW.md) makes
-`develop` the default branch. One active repository here is still on `main`: `redrob-labs`.
-The archived `redrob-image`, `redrob-studio` and `redrob-verify` are too. Five active ones are on
-`develop`. Changing a default branch is a breaking change to CI, because a workflow filtered on
-`branches: [main]` stops running silently, so `redrob-labs` needs its workflow branch filters
-audited in the same change.
+`develop` the default branch. All five active repositories here (`redrob-code`, `redrob-canvas`,
+`redrob-film`, `redrob-cad`, `redrob-ui`) are on `develop`. Only the archived `redrob-image`,
+`redrob-studio` and `redrob-verify` are still on `main`, and an archived repository takes no
+changes, so they stay as they are. The `redrob-labs` website repository lives in the other
+organization and follows its rules there.
 
 ## This repository's own branches
 

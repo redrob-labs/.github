@@ -41,11 +41,10 @@ English: [README.md](./README.md)
 기록되지 않은 격차는 표준이 틀린 것으로 읽히므로 적어 둡니다.
 
 [GITFLOW.ko.md](https://github.com/mckinley-and-rice/.github/blob/main/docs/GITFLOW.ko.md) 는
-`develop` 을 기본 브랜치로 삼습니다. 여기서 쓰는 저장소 중 `redrob-labs` 하나가 아직 `main` 입니다.
-보관된 `redrob-image`, `redrob-studio`, `redrob-verify` 도 `main` 입니다. 쓰는 저장소 다섯 개는
-`develop` 입니다. 기본 브랜치를 바꾸는 것은 CI에 대한 브레이킹 체인지입니다. `branches: [main]` 로
-필터된 워크플로가 조용히 돌기를 멈추기 때문입니다. 그래서 `redrob-labs` 는 같은 변경 안에서 워크플로
-브랜치 필터를 전수 점검해야 합니다.
+`develop` 을 기본 브랜치로 삼습니다. 여기서 쓰는 저장소 다섯 개(`redrob-code`, `redrob-canvas`,
+`redrob-film`, `redrob-cad`, `redrob-ui`)는 모두 `develop` 입니다. 보관된 `redrob-image`,
+`redrob-studio`, `redrob-verify` 만 아직 `main` 이고, 보관된 저장소는 변경을 받지 않으므로 그대로
+둡니다. `redrob-labs` 웹사이트 저장소는 다른 조직에 있고 그곳 규칙을 따릅니다.
 
 ## 이 저장소 자신의 브랜치
 
